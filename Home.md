@@ -19,11 +19,9 @@ Datsys is for stitching together the other dat projects into a unified whole.
 
 #### Usage
 
-`git clone https://github.com/metasoarous/datsys.git`
+`git clone -b dev-merging https://github.com/metasoarous/datsys.git`
 
 `cd datsys`
-
-`git checkout dev-merging`
 
 `lein new datsys testapp`
 
