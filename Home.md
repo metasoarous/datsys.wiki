@@ -1,5 +1,7 @@
 Welcome to the Datsys wiki!
 
+!!!: current `symmetric` branch for `datsys` is one behind `datsync`. working on the update now.
+
 ## Roadmap
 
 This software is very much in alpha state, hopefully this will change in the near future. Currently the code base contains too much and we are in the process of simplifying.
